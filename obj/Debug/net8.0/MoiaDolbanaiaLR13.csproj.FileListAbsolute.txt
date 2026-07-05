@@ -1,0 +1,15 @@
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\bin\Debug\net8.0\MoiaDolbanaiaLR13.exe
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\bin\Debug\net8.0\MoiaDolbanaiaLR13.deps.json
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\bin\Debug\net8.0\MoiaDolbanaiaLR13.runtimeconfig.json
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\bin\Debug\net8.0\MoiaDolbanaiaLR13.dll
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\bin\Debug\net8.0\MoiaDolbanaiaLR13.pdb
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.AssemblyInfoInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.AssemblyInfo.cs
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.csproj.CoreCompileInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.sourcelink.json
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.dll
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\refint\MoiaDolbanaiaLR13.dll
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.pdb
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\MoiaDolbanaiaLR13.genruntimeconfig.cache
+C:\Users\matve\OneDrive\Рабочий стол\.Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLR13\obj\Debug\net8.0\ref\MoiaDolbanaiaLR13.dll
