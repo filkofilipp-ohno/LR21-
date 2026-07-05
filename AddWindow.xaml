@@ -1,0 +1,22 @@
+﻿<Window x:Class="Lab28.AddWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление записи" Height="400" Width="420">
+
+    <ScrollViewer>
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel x:Name="FieldsPanel" />
+
+            <Button Content="Добавить"
+                    Grid.Row="1"
+                    Height="35"
+                    Margin="0,10,0,0"
+                    Click="BtnAdd_Click"/>
+        </Grid>
+    </ScrollViewer>
+</Window>
