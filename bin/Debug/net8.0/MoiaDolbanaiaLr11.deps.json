@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MoiaDolbanaiaLr11/1.0.0": {
+        "runtime": {
+          "MoiaDolbanaiaLr11.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MoiaDolbanaiaLr11/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

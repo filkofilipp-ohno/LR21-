@@ -1,0 +1,29 @@
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.exe
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.deps.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.runtimeconfig.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.pdb
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.AssemblyInfoInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.AssemblyInfo.cs
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.csproj.CoreCompileInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.sourcelink.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\refint\MoiaDolbanaiaLr11.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.pdb
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.genruntimeconfig.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\MoiaDolbanaiaLr11\obj\Debug\net8.0\ref\MoiaDolbanaiaLr11.dll
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.exe
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.deps.json
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.runtimeconfig.json
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.dll
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\bin\Debug\net8.0\MoiaDolbanaiaLr11.pdb
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.GeneratedMSBuildEditorConfig.editorconfig
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.AssemblyInfoInputs.cache
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.AssemblyInfo.cs
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.csproj.CoreCompileInputs.cache
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.dll
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\refint\MoiaDolbanaiaLr11.dll
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.pdb
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\MoiaDolbanaiaLr11.genruntimeconfig.cache
+D:\.ШарагаСтрашна\КПИТЫП\Сдал\MoiaDolbanaiaLr11\obj\Debug\net8.0\ref\MoiaDolbanaiaLr11.dll
