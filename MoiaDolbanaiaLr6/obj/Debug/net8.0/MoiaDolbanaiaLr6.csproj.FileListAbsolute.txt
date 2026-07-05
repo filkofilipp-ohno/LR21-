@@ -1,0 +1,15 @@
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.AssemblyInfoInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.AssemblyInfo.cs
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.csproj.CoreCompileInputs.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.sourcelink.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\bin\Debug\net8.0\MoiaDolbanaiaLr6.exe
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\bin\Debug\net8.0\MoiaDolbanaiaLr6.deps.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\bin\Debug\net8.0\MoiaDolbanaiaLr6.runtimeconfig.json
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\bin\Debug\net8.0\MoiaDolbanaiaLr6.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\bin\Debug\net8.0\MoiaDolbanaiaLr6.pdb
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\refint\MoiaDolbanaiaLr6.dll
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.pdb
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\MoiaDolbanaiaLr6.genruntimeconfig.cache
+C:\Users\matve\OneDrive\Рабочий стол\Шарага (Страшна)\КПИТЫП\Лр6\MoiaDolbanaiaLr6\MoiaDolbanaiaLr6\obj\Debug\net8.0\ref\MoiaDolbanaiaLr6.dll
